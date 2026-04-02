@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КІ-405 Кордіяка - Smart Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen" class="screen">
+        <div class="login-card">
+            <h1>Вітаємо у Smart Dashboard</h1>
+            <p>Будь ласка, введіть своє ім'я для входу:</p>
+            <form id="login-form">
+                <input type="text" id="username-input" placeholder="Ваше ім'я..." required>
+                <button type="submit">Увійти</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="dashboard-screen" class="screen hidden">
+        <header>
+            <h2 id="greeting">Привіт, Користувач!</h2>
+            <button id="logout-btn">Вийти</button>
+        </header>
+
+        <main class="dashboard-grid">
+            <div class="widget weather-widget">
+                <h3>Погода у Львові</h3>
+                <div id="weather-content">
+                    <p class="loading">Завантаження даних...</p>
+                </div>
+            </div>
+
+            <div class="widget todo-widget">
+                <h3>Мої завдання</h3>
+                <form id="todo-form">
+                    <input type="text" id="todo-input" placeholder="Що потрібно зробити?" required>
+                    <button type="submit">Додати</button>
+                </form>
+                <ul id="todo-list"></ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
